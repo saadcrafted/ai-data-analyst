@@ -6,6 +6,8 @@ insights, charts and a data-health check.
 **Key idea:** code does all the calculations, the AI only explains them, and a checker
 verifies every number in the text against the computed results.
 
+![Report preview](report-preview.png)
+
 ## What it does
 - Loads and cleans CSV and Excel files, then profiles each column by its data, not its name
 - An AI planner chooses which analyses to run, and its plan is validated before it is used
