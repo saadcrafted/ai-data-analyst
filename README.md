@@ -7,6 +7,7 @@ insights, charts and a data-health check.
 verifies every number in the text against the computed results.
 
 ![Report preview](report-preview.png)
+▶️ [Watch the 90-second demo]https://youtu.be/HboddbeNgh0?si=4SVCtUL97q6R7UpU
 
 ## What it does
 - Loads and cleans CSV and Excel files, then profiles each column by its data, not its name
