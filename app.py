@@ -48,3 +48,4 @@ if result:
         mime="text/html",
     )
     components.html(result["html"], height=900, scrolling=True)
+st.caption("Developed by SaadCrafted · © 2026 Saad")
