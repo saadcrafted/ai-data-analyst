@@ -1,5 +1,17 @@
 # AI Data Analyst
 
+## Share Your Experience
+
+If you tried this project, I'd love to hear how it went.
+
+Post about it on Instagram, Facebook, X or any platform you like, and tag **@saadcrafted** so I can find it. With your permission, I'll share your post.
+
+Your feedback shows me how the tool works on real data, what is useful and what needs fixing, and it helps me make the next version better.
+
+Thank you for trying it.
+
+---
+
 Upload any CSV or Excel file, whatever its columns, and get a clear analysis report with
 insights, charts and a data-health check.
 
